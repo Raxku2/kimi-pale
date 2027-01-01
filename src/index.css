@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  font-family: "Satoshi";
+}
+
+/* Satoshi Local Font Faces */
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-300.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-300-italic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-400.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-400-italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-500.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-500-italic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-700.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-700-italic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-900.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/Satoshi/Satoshi-900-italic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@theme static {
+  /* Typography */
+  --font-sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+  --font-satoshi: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+
+  /* Signature Core & Hero Accent */
+  --color-viridian-lime: #9ce728;
+  --color-noir-absolu: #0a0c0e;
+  --color-alabaster-ivory: #faf7f1;
+
+  /* Harmonic & Conversion Tonalities */
+  --color-abyssal-lapis: #0f233f;
+  --color-rouge-opera: #9e1620;
+  --color-titanium-slate: #686d72;
+
+  /* Support & Micro-Interaction Utilities */
+  --color-warm-border: #e4e1d8;
+  --color-dark-micro-rule: #1d2024;
+  --color-muted-bone: #d5d2c9;
+  --color-utility-graphite: #7b8086;
+
+  /* Semantic Aliases */
+  --color-brand-cta: var(--color-viridian-lime);
+  --color-brand-ink: var(--color-noir-absolu);
+  --color-brand-canvas: var(--color-alabaster-ivory);
+  --color-brand-trust: var(--color-abyssal-lapis);
+  --color-brand-scarcity: var(--color-rouge-opera);
+  --color-brand-muted: var(--color-titanium-slate);
+}
+
+/* Hide spin buttons in Chrome, Safari, Edge, and Opera */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide spin buttons in Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
